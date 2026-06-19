@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/haoxi/AppData/Roaming/Code/logs/**)",
+      "Read(//c/Users/haoxi/AppData/Roaming/**)",
+      "Read(//c/Users/haoxi/**)",
+      "Skill(update-config)",
+      "Skill(update-config:*)"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\haoxi\\.claude",
+      "c:\\Users\\haoxi\\.codex"
+    ]
+  }
+}

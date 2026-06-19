@@ -1,0 +1,30 @@
+{
+  "Shot1-Hook": {
+    "task_id": "task_wTTylbDMCoqPNDK288m482Ob8l9jfgiQ",
+    "status": "completed",
+    "duration": "5.0",
+    "resolution": "1280x704",
+    "url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-v2.0/2026/06/19/video_cc8066c9c14393dcd2082eea20f0cc5d934faa7e66bc7a42.mp4"
+  },
+  "Shot2-Story": {
+    "task_id": "task_COgpxwaXyv2KbDgEkSUAvqvGAOFUPDo9",
+    "status": "completed",
+    "duration": "5.0",
+    "resolution": "1280x704",
+    "url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-v2.0/2026/06/19/video_f8ff42960a1ee750f6e32cbe347dbbca3121b8d63d73c76e.mp4"
+  },
+  "Shot3-VisualFeast": {
+    "task_id": "task_3SjEONmgT5WFFCjIFyUoMgs9tdrtDut1",
+    "status": "completed",
+    "duration": "5.0",
+    "resolution": "1280x704",
+    "url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-v2.0/2026/06/19/video_1087a33b9cec38985d8aa2ed8ea93581173b8ef8a2d5904c.mp4"
+  },
+  "Shot4-EmotionalHit": {
+    "task_id": "task_GpomUTt1ea7oA39GgJolwgKRpOqQ6v9M",
+    "status": "completed",
+    "duration": "5.0",
+    "resolution": "1280x704",
+    "url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-v2.0/2026/06/19/video_17b705ef7a4039a62b1f2ac72cf59067a818916c49f84171.mp4"
+  }
+}
